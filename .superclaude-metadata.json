@@ -2,20 +2,42 @@
   "commands": {
     "auto_update": false,
     "enabled": true,
-    "version": "3.0.0"
+    "version": "4.0.8"
   },
   "components": {
+    "agents": {
+      "agents_count": 14,
+      "agents_list": [
+        "backend-architect.md",
+        "devops-architect.md",
+        "frontend-architect.md",
+        "learning-guide.md",
+        "performance-engineer.md",
+        "python-expert.md",
+        "quality-engineer.md",
+        "refactoring-expert.md",
+        "requirements-analyst.md",
+        "root-cause-analyst.md",
+        "security-engineer.md",
+        "socratic-mentor.md",
+        "system-architect.md",
+        "technical-writer.md"
+      ],
+      "category": "agents",
+      "installed_at": "2025-08-29T17:06:58.191777",
+      "version": "4.0.8"
+    },
     "commands": {
       "category": "commands",
-      "files_count": 17,
-      "installed_at": "2025-08-16T05:19:49.141044",
-      "version": "3.0.0"
+      "files_count": 21,
+      "installed_at": "2025-08-29T17:06:58.185958",
+      "version": "4.0.8"
     },
     "core": {
       "category": "core",
-      "files_count": 9,
-      "installed_at": "2025-08-16T05:19:49.080082",
-      "version": "3.0.0"
+      "files_count": 3,
+      "installed_at": "2025-08-29T17:06:58.175434",
+      "version": "4.0.8"
     },
     "hooks": {
       "files_count": 0,
@@ -25,9 +47,33 @@
     },
     "mcp": {
       "category": "integration",
+      "configured_servers": [
+        "context7",
+        "sequential",
+        "playwright",
+        "serena"
+      ],
+      "installed": true,
       "installed_at": "2025-08-16T05:21:52.445787",
+      "servers_configured": 4,
       "servers_count": 4,
-      "version": "3.0.0"
+      "version": "4.0.8"
+    },
+    "mcp_docs": {
+      "files_count": 4,
+      "installed": true,
+      "servers_documented": [
+        "context7",
+        "sequential",
+        "playwright",
+        "serena"
+      ],
+      "version": "4.0.8"
+    },
+    "modes": {
+      "files_count": 5,
+      "installed": true,
+      "version": "4.0.8"
     }
   },
   "framework": {
@@ -37,7 +83,7 @@
     "description": "AI-enhanced development framework for Claude Code",
     "installation_type": "global",
     "name": "SuperClaude",
-    "version": "3.0.0"
+    "version": "4.0.8"
   },
   "mcp": {
     "auto_update": false,
@@ -53,6 +99,6 @@
     "auto_update": false,
     "enabled": true,
     "profile": "default",
-    "version": "3.0.0"
+    "version": "4.0.8"
   }
 }
